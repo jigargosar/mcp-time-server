@@ -1,0 +1,19 @@
+{
+  "name": "mcp-time-server",
+  "version": "1.0.0",
+  "description": "MCP server that provides current time — so your AI assistant knows what time it is",
+  "type": "module",
+  "main": "index.js",
+  "bin": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": ["mcp", "time", "claude-code"],
+  "author": "Jigar Gosar",
+  "license": "MIT",
+  "packageManager": "pnpm@10.18.0",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.28.0",
+    "zod": "4.3.6"
+  }
+}
